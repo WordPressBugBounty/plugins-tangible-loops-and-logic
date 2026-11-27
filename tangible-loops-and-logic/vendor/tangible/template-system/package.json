@@ -1,7 +1,7 @@
 {
   "name": "@tangible/template-system",
   "description": "Template System module",
-  "version": "2026.10.6",
+  "version": "2026.11.26",
   "type": "module",
   "engines": {
     "node": ">=18"
@@ -45,6 +45,7 @@
     "env:test:7.4": "WP_ENV_PHP_VERSION=7.4 wp-env start && npm run env:test",
     "env:test:8.2": "WP_ENV_PHP_VERSION=8.2 wp-env start && npm run env:test",
     "env:test:8.4": "WP_ENV_PHP_VERSION=8.4 wp-env start && npm run env:test",
+    "env:test:8.6": "WP_ENV_PHP_VERSION=8.6 wp-env start && npm run env:test",
     "env:destroy": "wp-env destroy",
     "env:clean": "wp-env clean all",
     "-- End-to-end testing --": "https://playwright.dev/",
